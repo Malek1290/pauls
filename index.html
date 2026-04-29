@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paul's Plaice | Torquay</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <style>
+        body { background-color: #001524; color: white; scroll-behavior: smooth; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,21,36,0.7), rgba(0,21,36,0.7)), url('img21.jpg'); /* صورتك للسمك الذهبي */
+            background-size: cover;
+            background-position: center;
+        }
+        .menu-card-img {
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 flex justify-between items-center px-8 py-6 backdrop-blur-md border-b border-white/10">
+        <h1 class="text-2xl font-black italic tracking-tighter uppercase">Paul's <span class="text-[#FFC300]">Plaice</span></h1>
+        <a href="https://wa.me/+441803327857" class="bg-[#FFC300] text-black px-5 py-2 rounded-full font-bold text-sm tracking-widest">ORDER Now</a>
+    </nav>
+
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 hero-bg scale-110"></div>
+        <div class="relative z-10 text-center">
+            <h2 id="hero-title" class="text-5xl md:text-8xl font-black uppercase italic leading-tight">
+                The Best <span class="text-[#FFC300]">Fish & Chips</span> <br> in Torquay
+            </h2>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white text-[#001524] rounded-t-[40px] relative z-20">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="menu-item opacity-0 translate-y-10">
+                    <div class="h-64 rounded-2xl menu-card-img mb-4" style="background-image: url('img41.jpg');"></div>
+                    <h3 class="text-2xl font-black italic">Battered Hamburgers</h3>
+                    <p class="text-[#FFC300] font-bold">£1.90 </p>
+                </div>
+
+                <div class="menu-item opacity-0 translate-y-10">
+                    <div class="h-64 rounded-2xl menu-card-img mb-4" style="background-image: url('img23.jpg');"></div>
+                    <h3 class="text-2xl font-black italic">Traditional Fish</h3>
+                    <p class="text-[#FFC300] font-bold font-mono">Premium Quality [cite: 21, 50]</p>
+                </div>
+
+                <div class="menu-item opacity-0 translate-y-10">
+                    <div class="h-64 rounded-2xl menu-card-img mb-4" style="background-image: url('img57.jpg');"></div>
+                    <h3 class="text-2xl font-black italic">Vegi Burger</h3>
+                    <p class="text-[#FFC300] font-bold">£2.60 [cite: 58]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#001524] py-16 px-6 text-center">
+        <div class="max-w-2xl mx-auto border border-white/10 p-8 rounded-3xl">
+            <h3 class="text-[#FFC300] font-bold uppercase tracking-widest mb-4">Visit Us</h3>
+            <p class="text-xl mb-6">170 Barton Hill Rd, Torquay TQ2 8HN [cite: 92]</p>
+            <div class="grid grid-cols-2 gap-4 text-sm text-gray-400 italic">
+                <div>Mon-Fri: 12.00-2.00 / 4.45-10.00 [cite: 37]</div>
+                <div>Sat: 12.00-2.00 / 4.45-8.00 [cite: 37]</div>
+                <div class="col-span-2 text-red-500 uppercase">Sunday: Closed [cite: 38]</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // حل مشكلة تعليق الـ Scroll عن طريق GSAP بشكل بسيط
+        gsap.to(".hero-bg", {
+            scrollTrigger: {
+                trigger: "section",
+                start: "top top",
+                scrub: 1
+            },
+            y: 100,
+            scale: 1.2
+        });
+
+        // تحريك العناصر عند السكرول (Stagger)
+        gsap.to(".menu-item", {
+            scrollTrigger: {
+                trigger: ".container",
+                start: "top 80%",
+            },
+            opacity: 1,
+            y: 0,
+            stagger: 0.2,
+            duration: 1,
+            ease: "power3.out"
+        });
+
+        // انيميشن العنوان
+        gsap.from("#hero-title", {
+            opacity: 0,
+            scale: 0.8,
+            duration: 1.5,
+            ease: "expo.out"
+        });
+    </script>
+</body>
+</html>
