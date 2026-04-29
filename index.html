@@ -3,71 +3,155 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Paul's Plaice | Torquay</title>
+    
+    <title>Paul's Plaice | Best Traditional Fish & Chips in Torquay</title>
+    <meta name="title" content="Paul's Plaice | Best Traditional Fish & Chips in Torquay">
+    <meta name="description" content="Enjoy the finest traditional Fish and Chips at Paul's Plaice, Torquay. Freshly cooked, golden-fried meals including Cornish pasties, pies, and burgers. Call +441803327857 to order.">
+    <meta name="keywords" content="Fish and Chips Torquay, Paul's Plaice, Takeaway Torquay, Traditional Fish Chips UK, Barton Hill Road food, best seafood Torquay">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://paulsplaice.co.uk/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://paulsplaice.co.uk/">
+    <meta property="og:title" content="Paul's Plaice | Traditional Fish & Chips">
+    <meta property="og:description" content="Freshly cooked traditional meals in the heart of Torquay. See our menu and call to order!">
+    <meta property="og:image" content="img21.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Paul's Plaice | Torquay's Finest Fish & Chips">
+    <meta property="twitter:description" content="Taste the tradition at Paul's Plaice. Golden-fried goodness in every bite.">
+    <meta property="twitter:image" content="img21.jpg">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FishAndChipsRestaurant",
+      "name": "Paul's Plaice",
+      "image": "img21.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "170 Barton Hill Rd, Barton",
+        "addressLocality": "Torquay",
+        "postalCode": "TQ2 8HN",
+        "addressCountry": "GB"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 50.4851,
+        "longitude": -3.5413
+      },
+      "telephone": "+441803327857",
+      "url": "https://paulsplaice.co.uk/",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "12:00", "closes": "14:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "16:45", "closes": "22:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "12:00", "closes": "14:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "16:45", "closes": "20:00"
+        }
+      ]
+    }
+    </script>
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
     <style>
-        body { background-color: #001524; color: white; scroll-behavior: smooth; }
+        body { background-color: #001524; color: white; }
         .hero-bg {
-            background-image: linear-gradient(rgba(0,21,36,0.7), rgba(0,21,36,0.7)), url('img21.jpg'); /* صورتك للسمك الذهبي */
+            background-image: linear-gradient(rgba(0,21,36,0.6), rgba(0,21,36,0.8)), url('img21.jpg');
             background-size: cover;
             background-position: center;
         }
-        .menu-card-img {
-            background-size: cover;
-            background-position: center;
-        }
+        .text-gold { color: #FFC300; }
+        .bg-gold { background-color: #FFC300; }
     </style>
 </head>
 <body class="antialiased overflow-x-hidden">
 
-    <nav class="fixed w-full z-50 flex justify-between items-center px-8 py-6 backdrop-blur-md border-b border-white/10">
-        <h1 class="text-2xl font-black italic tracking-tighter uppercase">Paul's <span class="text-[#FFC300]">Plaice</span></h1>
-        <a href="https://wa.me/+441803327857" class="bg-[#FFC300] text-black px-5 py-2 rounded-full font-bold text-sm tracking-widest">ORDER Now</a>
+    <nav class="fixed w-full z-50 flex justify-between items-center px-6 md:px-12 py-6 backdrop-blur-lg border-b border-white/5">
+        <h1 class="text-2xl font-black italic tracking-tighter uppercase">Paul's <span class="text-gold">Plaice</span></h1>
+        <a href="https://wa.me/+441803327857" class="bg-gold text-black px-6 py-2 rounded-full font-bold text-xs md:text-sm tracking-widest hover:scale-105 transition">ORDER NOW</a>
     </nav>
 
-    <section class="relative h-screen flex items-center justify-center overflow-hidden">
-        <div class="absolute inset-0 hero-bg scale-110"></div>
-        <div class="relative z-10 text-center">
+    <section class="relative h-screen flex items-center justify-center">
+        <div class="absolute inset-0 hero-bg"></div>
+        <div class="relative z-10 text-center px-4">
+            <span class="text-gold uppercase tracking-[0.3em] font-bold mb-4 block animate-pulse">Torquay's Tradition</span>
             <h2 id="hero-title" class="text-5xl md:text-8xl font-black uppercase italic leading-tight">
-                The Best <span class="text-[#FFC300]">Fish & Chips</span> <br> in Torquay
+                Authentic <br> <span class="text-gold">Fish & Chips</span>
             </h2>
         </div>
     </section>
 
-    <section class="py-20 bg-white text-[#001524] rounded-t-[40px] relative z-20">
+    <section class="py-24 bg-white text-[#001524] rounded-t-[50px] relative z-20">
         <div class="container mx-auto px-6">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="menu-item opacity-0 translate-y-10">
-                    <div class="h-64 rounded-2xl menu-card-img mb-4" style="background-image: url('img41.jpg');"></div>
-                    <h3 class="text-2xl font-black italic">Battered Hamburgers</h3>
-                    <p class="text-[#FFC300] font-bold">£1.90 </p>
+            <div class="mb-16 text-center">
+                <h3 class="text-4xl font-black italic uppercase mb-2">Our Specials</h3>
+                <div class="w-20 h-1 bg-gold mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="menu-item opacity-0 translate-y-10 group">
+                    <div class="h-72 rounded-3xl overflow-hidden mb-6 shadow-2xl">
+                        <div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition duration-700" style="background-image: url('img41.jpg');"></div>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-2xl font-black italic">Battered Burger</h4>
+                        <span class="text-xl font-bold text-gold">£1.90</span>
+                    </div>
                 </div>
 
-                <div class="menu-item opacity-0 translate-y-10">
-                    <div class="h-64 rounded-2xl menu-card-img mb-4" style="background-image: url('img23.jpg');"></div>
-                    <h3 class="text-2xl font-black italic">Traditional Fish</h3>
-                    <p class="text-[#FFC300] font-bold font-mono">Premium Quality [cite: 21, 50]</p>
+                <div class="menu-item opacity-0 translate-y-10 group">
+                    <div class="h-72 rounded-3xl overflow-hidden mb-6 shadow-2xl">
+                        <div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition duration-700" style="background-image: url('img23.jpg');"></div>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-2xl font-black italic">Premium Cod</h4>
+                        <span class="text-xl font-bold text-gold">Fresh</span>
+                    </div>
                 </div>
 
-                <div class="menu-item opacity-0 translate-y-10">
-                    <div class="h-64 rounded-2xl menu-card-img mb-4" style="background-image: url('img57.jpg');"></div>
-                    <h3 class="text-2xl font-black italic">Vegi Burger</h3>
-                    <p class="text-[#FFC300] font-bold">£2.60 [cite: 58]</p>
+                <div class="menu-item opacity-0 translate-y-10 group">
+                    <div class="h-72 rounded-3xl overflow-hidden mb-6 shadow-2xl">
+                        <div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition duration-700" style="background-image: url('img57.jpg');"></div>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-2xl font-black italic">Vegi Burger</h4>
+                        <span class="text-xl font-bold text-gold">£2.60</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="bg-[#001524] py-16 px-6 text-center">
-        <div class="max-w-2xl mx-auto border border-white/10 p-8 rounded-3xl">
-            <h3 class="text-[#FFC300] font-bold uppercase tracking-widest mb-4">Visit Us</h3>
-            <p class="text-xl mb-6">170 Barton Hill Rd, Torquay TQ2 8HN [cite: 92]</p>
-            <div class="grid grid-cols-2 gap-4 text-sm text-gray-400 italic">
-                <div>Mon-Fri: 12.00-2.00 / 4.45-10.00 [cite: 37]</div>
-                <div>Sat: 12.00-2.00 / 4.45-8.00 [cite: 37]</div>
-                <div class="col-span-2 text-red-500 uppercase">Sunday: Closed [cite: 38]</div>
+    <footer class="bg-[#001524] py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h3 class="text-3xl font-black italic mb-8">Ready to Order?</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 text-left bg-white/5 p-10 rounded-[40px] border border-white/10">
+                <div>
+                    <p class="text-gold font-bold uppercase tracking-widest mb-2">Location</p>
+                    <p class="text-xl">170 Barton Hill Rd, Barton,<br>Torquay TQ2 8HN</p>
+                </div>
+                <div>
+                    <p class="text-gold font-bold uppercase tracking-widest mb-2">Contact</p>
+                    <a href="tel:+441803327857" class="text-3xl font-black hover:text-gold transition">+44 1803 327857</a>
+                </div>
             </div>
         </div>
     </footer>
@@ -75,36 +159,25 @@
     <script>
         gsap.registerPlugin(ScrollTrigger);
 
-        // حل مشكلة تعليق الـ Scroll عن طريق GSAP بشكل بسيط
-        gsap.to(".hero-bg", {
-            scrollTrigger: {
-                trigger: "section",
-                start: "top top",
-                scrub: 1
-            },
+        // Hero Reveal
+        gsap.from("#hero-title", {
             y: 100,
-            scale: 1.2
+            opacity: 0,
+            duration: 1.5,
+            ease: "expo.out"
         });
 
-        // تحريك العناصر عند السكرول (Stagger)
+        // Menu Stagger
         gsap.to(".menu-item", {
             scrollTrigger: {
                 trigger: ".container",
-                start: "top 80%",
+                start: "top 80%"
             },
-            opacity: 1,
             y: 0,
+            opacity: 1,
             stagger: 0.2,
-            duration: 1,
-            ease: "power3.out"
-        });
-
-        // انيميشن العنوان
-        gsap.from("#hero-title", {
-            opacity: 0,
-            scale: 0.8,
-            duration: 1.5,
-            ease: "expo.out"
+            duration: 1.2,
+            ease: "power4.out"
         });
     </script>
 </body>
